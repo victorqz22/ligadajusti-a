@@ -1,0 +1,36 @@
+h1{
+    color:red;
+    text-align:center;
+    font-size: 50px; 
+}
+p{
+    font-family: 'lucida Sans','lucida Sans Regular','lucida Grande','lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-indent: 30px;
+    font-weight: bold;
+}
+h2{
+    font: size 22px;
+    color:blue;
+    font-style: italic;
+    text-align: right;
+}
+h3{
+    text-decoration: underline;
+    color: #007722;
+    letter-spacing: 15px;
+}
+h4{
+    color: #007722;
+    word-spacing: 18px;
+    text-transform: uppercase;
+}
+h5{
+    font-size: 22px;
+    color:blue;
+    text-transform: capitalize;
+}
+h6{
+    font-size: 16px;
+    color:#8A7B2C;
+    text-transform: lowercase;
+}
